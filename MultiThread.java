@@ -12,5 +12,5 @@ class MyThread extends Thread {
         t1.start();
 
         System.out.println("Main thread is running");
-    }
+    };
 };
